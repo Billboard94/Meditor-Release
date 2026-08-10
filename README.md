@@ -2,6 +2,8 @@
 
 **A markdown editor that publishes straight to Medium — write, preview, and ship without leaving the app.**
 
+**Download the latest version from the [Meditor website](https://nearfield-hq.de/meditor).**
+
 ![Meditor v1.0.0 — light & dark theme](releases/meditor_v0.1.0-beta_screenshot.png)
 
 Meditor is a cross-platform desktop editor (Linux, macOS, Windows) built with
@@ -52,6 +54,10 @@ maintained in a separate private repository and is not published here.
 
 ## Downloads
 
+**New releases are published on the [Meditor website](https://nearfield-hq.de/meditor).**
+GitHub releases below are kept as a mirror; newer versions may only be
+available on the website.
+
 | Platform | Package | Architecture | Notes |
 |----------|---------|--------------|-------|
 | Windows | `Meditor_1.2.0_x64-setup.exe` | x86_64 | NSIS installer, v1.2.0 |
@@ -71,6 +77,8 @@ maintained in a separate private repository and is not published here.
 
 ## Install
 
+**Always grab the newest installer from the [Meditor website](https://nearfield-hq.de/meditor).**
+
 - **Debian/Ubuntu:** `sudo dpkg -i meditor_1.1.0_amd64.deb` or `sudo apt install ./meditor_1.1.0_amd64.deb` (resolves deps automatically).
 - **Portable (any Linux):** download `meditor_1.1.0_amd64.AppImage`, `chmod +x`, and run it. Requires FUSE (`fuse2` on Arch, `libfuse2` on Debian/Ubuntu).
 - **macOS:** download `releases/Meditor_1.2.0_aarch64.dmg` on Apple Silicon
@@ -83,7 +91,9 @@ maintained in a separate private repository and is not published here.
      Gatekeeper warning ("app is from an unidentified developer"). To run it:
      - **Right-click** the app → **Open**, then click **Open** again, **or**
      - System Settings → Privacy & Security → allow Meditor under
-       *"Developer was not identified"*.
+       *"Developer was not identified"*, **or**
+     - Remove the quarantine attribute from the terminal:
+       `xattr -dr com.apple.quarantine /Applications/Meditor.app`
 - **Windows:** download `releases/Meditor_1.2.0_x64-setup.exe` and run it. Because
   the installer is **not yet code-signed**, SmartScreen may warn that it's an
   unrecognized app. Click **More info → Run anyway** to install. Meditor then
