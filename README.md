@@ -4,7 +4,7 @@
 
 **Download the latest version from the [Meditor website](https://nearfield-hq.de/meditor).**
 
-![Meditor v1.0.0 — light & dark theme](releases/meditor_v0.1.0-beta_screenshot.png)
+![Meditor with a real blog post loaded — editor and live Medium-style preview side by side, title auto-filled and tags suggested in the publish panel](screenshots/screen-why-meditor.png)
 
 Meditor is a cross-platform desktop editor (Linux, macOS, Windows) built with
 **Tauri 2 + Svelte 5**. It pairs a clean markdown writing experience with a
@@ -13,6 +13,35 @@ profile.
 
 This repository contains **compiled release packages only**. Source code is
 maintained in a separate private repository and is not published here.
+
+## Screenshots
+
+### Counting & privacy
+
+What counts toward your private writing statistics — and full control over
+tracking, notifications and local backups.
+
+![Counting and privacy panel](screenshots/screen-counting-privacy.png)
+
+### What counts
+
+Only what you **actually type** in the editor is credited. Pasted text, restored
+drafts, undo/redo and generated content count for zero.
+
+![What counts toward your statistics](screenshots/screen-what-counts.png)
+
+### Trophy cabinet
+
+A calm, private achievement list of 100 trophies — 50 bronze, 30 silver and 20
+gold. No points, no ranks, no leaderboards.
+
+![Trophy cards — gold in progress, bronze just unlocked](screenshots/screen-trophy-cards.png)
+
+### Lifetime statistics
+
+Lifetime totals and a seven-day writing rhythm, stored locally on your machine.
+
+![Statistics panel with lifetime words and a 7-day rhythm chart](screenshots/screen-cabinet-full.png)
 
 ## What's New in v1.2.0
 
