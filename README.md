@@ -1,8 +1,11 @@
-# Meditor — Releases
+# NearDelta — Releases
 
 **A markdown editor that publishes straight to Medium — write, preview, and ship without leaving the app.**
 
-**Download the latest version from the [Meditor website](https://nearfield-hq.de/meditor).**
+**Download the latest version from the [NearDelta website](https://nearfield-hq.de/neardelta).**
+
+NearDelta was called **Meditor** up to version 2.4.3. It is the same app: settings, logins and documents
+carry over. The packages, screenshots and release notes below are from before the rename.
 
 ![Meditor with a real blog post loaded — editor and live Medium-style preview side by side, title auto-filled and tags suggested in the publish panel](screenshots/screen-why-meditor.png)
 
@@ -12,7 +15,7 @@ A formatting toolbar sits above the editor, and tag suggestions now come from a 
 
 ![Meditor's new formatting toolbar above the editor, and weighted tag-suggestion chips (Obsidian, Dataview, Productivity, Note Taking, Database) in the publish panel](screenshots/screen-formatting-tags.png)
 
-Meditor is a cross-platform desktop editor (Linux, macOS, Windows) built with
+NearDelta is a cross-platform desktop editor (Linux, macOS, Windows) built with
 **Tauri 2 + Svelte 5**. It pairs a clean markdown writing experience with a
 live, Medium-style preview, then publishes your post directly to your Medium
 profile.
@@ -126,7 +129,7 @@ publish pipeline and will reach them with the next cross-platform build.*
 
 ## Downloads
 
-**New releases are published on the [Meditor website](https://nearfield-hq.de/meditor).**
+**New releases are published on the [NearDelta website](https://nearfield-hq.de/neardelta).**
 GitHub releases below are kept as a mirror; newer versions may only be
 available on the website.
 
@@ -160,7 +163,7 @@ available on the website.
 
 ## Install
 
-**Always grab the newest installer from the [Meditor website](https://nearfield-hq.de/meditor).**
+**Always grab the newest installer from the [NearDelta website](https://nearfield-hq.de/neardelta).**
 
 - **Debian/Ubuntu:** `sudo dpkg -i meditor_1.1.0_amd64.deb` or `sudo apt install ./meditor_1.1.0_amd64.deb` (resolves deps automatically).
 - **Portable (any Linux):** download `meditor_1.1.0_amd64.AppImage`, `chmod +x`, and run it. Requires FUSE (`fuse2` on Arch, `libfuse2` on Debian/Ubuntu).
